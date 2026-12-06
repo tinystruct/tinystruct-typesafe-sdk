@@ -6,11 +6,11 @@
 
     <groupId>org.tinystruct</groupId>
     <artifactId>tinystruct-typesafe</artifactId>
-    <version>1.0.1</version>
+    <version>1.0.2</version>
     <packaging>pom</packaging>
     <name>tinystruct-typesafe</name>
     <description>Natural-language semantic dispatcher for tinystruct @Action methods powered by TypeSafe Jev.</description>
-    <url>https://github.com/tinystruct/tinystruct-typesafe</url>
+    <url>https://github.com/tinystruct/tinystruct-typesafe-sdk</url>
 
     <licenses>
         <license>
@@ -20,7 +20,7 @@
     </licenses>
 
     <scm>
-        <url>https://github.com/tinystruct/tinystruct-typesafe</url>
+        <url>https://github.com/tinystruct/tinystruct-typesafe-sdk</url>
     </scm>
     <developers>
         <developer>
@@ -42,8 +42,8 @@
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <tinystruct.version>1.7.38</tinystruct.version>
-        <tinystruct-workflow.version>1.0.3</tinystruct-workflow.version>
+        <tinystruct.version>1.8.0</tinystruct.version>
+        <tinystruct-workflow.version>1.0.4</tinystruct-workflow.version>
         <lettuce.version>7.9.0.RELEASE</lettuce.version>
         <junit.version>5.12.2</junit.version>
         <jacoco.version>0.8.11</jacoco.version>
