@@ -221,12 +221,12 @@ To integrate **tinystruct-typesafe** into your own application:
        <dependency>
            <groupId>org.tinystruct</groupId>
            <artifactId>tinystruct</artifactId>
-           <version>1.7.34</version>
+           <version>1.8.0</version>
        </dependency>
        <dependency>
            <groupId>org.tinystruct</groupId>
            <artifactId>tinystruct-typesafe-core</artifactId>
-           <version>1.0.0</version>
+           <version>1.0.2</version>
        </dependency>
    </dependencies>
    ```
