@@ -21,6 +21,8 @@
 
     <scm>
         <url>https://github.com/tinystruct/tinystruct-typesafe-sdk</url>
+        <connection>scm:git:https://github.com/tinystruct/tinystruct-typesafe-sdk.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com/tinystruct/tinystruct-typesafe-sdk.git</developerConnection>
     </scm>
     <developers>
         <developer>
