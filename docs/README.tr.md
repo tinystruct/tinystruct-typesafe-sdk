@@ -218,7 +218,7 @@ Bekleyen bir çağrının anlık görüntüsü (snapshot), argümanlarını tuta
        <dependency>
            <groupId>org.tinystruct</groupId>
            <artifactId>tinystruct</artifactId>
-           <version>1.8.0</version>
+           <version>1.8.5</version>
        </dependency>
        <dependency>
            <groupId>org.tinystruct</groupId>
